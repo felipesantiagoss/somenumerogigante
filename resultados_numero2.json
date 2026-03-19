@@ -1,0 +1,86 @@
+{
+  "arquivo": "/Users/felipefeu/Downloads/Atividade numero /numero2.txt",
+  "repeticoes": 3,
+  "workers_testados": [
+    1,
+    2,
+    4,
+    8,
+    12
+  ],
+  "soma_validada": 5384,
+  "ambiente": {
+    "python": "3.9.6",
+    "sistema": "Darwin",
+    "release": "25.0.0",
+    "arquitetura": "arm64",
+    "cpu": "arm",
+    "nucleos_logicos": 8,
+    "memoria_ram": "Nao identificada automaticamente",
+    "biblioteca_paralelizacao": "multiprocessing",
+    "numpy_disponivel": false,
+    "executado_em": "2026-03-18T20:43:19"
+  },
+  "resultados": {
+    "1": {
+      "workers": 1,
+      "tempos": [
+        1.320244834,
+        1.1830366250000002,
+        1.1703170420000002
+      ],
+      "media": 1.2245328336666668,
+      "soma": 5384,
+      "speedup": 1.0,
+      "eficiencia": 1.0
+    },
+    "2": {
+      "workers": 2,
+      "tempos": [
+        0.4751187090000002,
+        0.4423605420000003,
+        0.4448418329999999
+      ],
+      "media": 0.45410702800000013,
+      "soma": 5384,
+      "speedup": 2.6965731824495487,
+      "eficiencia": 1.3482865912247743
+    },
+    "4": {
+      "workers": 4,
+      "tempos": [
+        0.2430928330000004,
+        0.23863754100000012,
+        0.23937637499999997
+      ],
+      "media": 0.2403689163333335,
+      "soma": 5384,
+      "speedup": 5.094389292700959,
+      "eficiencia": 1.2735973231752398
+    },
+    "8": {
+      "workers": 8,
+      "tempos": [
+        0.186585,
+        0.18173700000000004,
+        0.17798604100000048
+      ],
+      "media": 0.18210268033333352,
+      "soma": 5384,
+      "speedup": 6.724408621691872,
+      "eficiencia": 0.840551077711484
+    },
+    "12": {
+      "workers": 12,
+      "tempos": [
+        0.18998716699999996,
+        0.17698833299999972,
+        0.18603512500000008
+      ],
+      "media": 0.18433687499999993,
+      "soma": 5384,
+      "speedup": 6.642907631295514,
+      "eficiencia": 0.5535756359412928
+    }
+  }
+}
